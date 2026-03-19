@@ -3,7 +3,8 @@
 <h4 align="center">Engineering Student | Problem Solver | Tech Explorer 🇮🇳</h4>
 
 <p align="center">
-  <img src="https://cdn.dribbble.com/userupload/22553452/file/original-bef4c9d5b9e203e1595b4caee2cb1008.gif" width="70%" />
+<img width="4000" height="4000" alt="image" src="https://github.com/user-attachments/assets/6df712e9-0862-4b7a-a7fe-0cceb9d6cb0b" />
+
 </p>
 
 <p align="center">
@@ -18,7 +19,7 @@
 - 📘 Currently Exploring: **Artificial Intelligence & Backend Systems**
 - 🤝 Open for: **Collaborations & Team Projects**
 - 💡 Interests: **Building scalable apps and solving real-world problems**
-- 📬 Contact: **your-email@example.com**
+- 📬 Contact: 2022.madhav.tandon@ves.ac.in
 
 ---
 
